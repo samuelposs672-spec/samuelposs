@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Samuel Poss</title>
+  <meta name="description" content="Contact Samuel Poss about your book's discoverability, book club placement, Goodreads and Listopia strategy, or to ask for a quote.">
+  <meta name="theme-color" content="#0f1b2d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact | Samuel Poss">
+  <meta property="og:description" content="Tell me about your book and how I can help it find readers.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230f1b2d'/%3E%3Ctext x='50' y='68' font-size='54' text-anchor='middle' fill='%23c9a227' font-family='Georgia' font-weight='bold'%3ESP%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <style>
+    [data-fs-success],[data-fs-error]{margin-top:16px;padding:15px 18px;border-radius:10px;font-size:.95rem}
+    [data-fs-success]{background:#eef8ee;border:1px solid #b9dcb9;color:#2b6a2b}
+    [data-fs-error]{background:#fdf0f0;border:1px solid #e3b5b5;color:#8a2c2c}
+    [data-fs-success]:empty,[data-fs-error]:empty{display:none}
+    span[data-fs-error]{display:block;margin:-12px 0 14px;padding:0;background:none;border:0;font-size:.85rem}
+    .hp-field{position:absolute;left:-9999px;height:0;overflow:hidden}
+  </style>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<div class="announce">Helping authors get found by the readers who are looking for them &middot; <a href="contact.html">Get in touch</a></div>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Samuel Poss home">
+      <span class="brand-mark">SP</span>
+      <span class="brand-text">Samuel Poss<small>Literary Reach Architect</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span></button>
+    <nav aria-label="Main">
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">My Story</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="process.html">Process</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a class="nav-cta" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero page-hero">
+  <div class="container">
+    <span class="eyebrow">Contact</span>
+    <h1>Tell me about your book</h1>
+    <p class="lead">Write to me with a few details. I read every message myself and reply by email.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+
+    <div class="form-card">
+      <h2 style="font-size:1.7rem;margin-bottom:6px">Send me a message</h2>
+      <p style="color:var(--muted)">The more you tell me, the more useful my reply will be.</p>
+
+      <form id="my-form" action="https://formspree.io/f/xbgyqekz" method="POST">
+
+        <input type="hidden" name="_subject" value="New message from the Samuel Poss website">
+        <div class="hp-field" aria-hidden="true">
+          <label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" required autocomplete="name" data-fs-field>
+          </div>
+          <div class="form-group">
+            <label for="email">Your email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" data-fs-field>
+            <span data-fs-error="email"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="book">Book title and genre</label>
+          <input type="text" id="book" name="book" required data-fs-field>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="role">I am a...</label>
+            <select id="role" name="role" data-fs-field>
+              <option>Self-published author</option>
+              <option>Traditionally published author</option>
+              <option>Small press or publisher</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="service">I'm interested in...</label>
+            <select id="service" name="service" data-fs-field>
+              <option>Not sure yet</option>
+              <option>Discoverability Audit</option>
+              <option>Amazon &amp; Retailer Optimization</option>
+              <option>Book Launch Strategy</option>
+              <option>Book Club Placement &amp; Outreach</option>
+              <option>Goodreads &amp; Listopia</option>
+              <option>International Reading Communities</option>
+              <option>Reviewer &amp; Creator Outreach</option>
+              <option>Consultation or Coaching</option>
+              <option>Publisher &amp; Imprint Support</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">About your book and what you're hoping for</label>
+          <textarea id="message" name="message" required data-fs-field></textarea>
+          <span data-fs-error="message"></span>
+        </div>
+
+        <button type="submit" class="btn btn-gold" data-fs-submit-btn>Send My Message</button>
+
+        <div data-fs-success></div>
+        <div data-fs-error></div>
+      </form>
+    </div>
+
+    <aside>
+      <div class="side-card">
+        <h3>Prefer to email?</h3>
+        <p>You can write to me directly at any time:</p>
+        <p><a href="mailto:samuelposs672@gmail.com">samuelposs672@gmail.com</a></p>
+      </div>
+      <div class="side-card">
+        <h3>What happens next</h3>
+        <ul class="check-list">
+          <li>I read your message myself</li>
+          <li>I reply by email, often with a few questions</li>
+          <li>If it looks like a good fit, I send a quote</li>
+          <li>We agree on a plan and begin</li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <h3>Good to know</h3>
+        <p style="margin:0">I work with authors and publishers all over the world, remotely. There's no obligation, and I'll always tell you what I think is realistic for your book.</p>
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand-mark">SP</span>
+          <span class="brand-text">Samuel Poss<small>Literary Reach Architect</small></span>
+        </a>
+        <p class="footer-about">Book marketing, discoverability and author visibility for authors who want to be found.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">My Story</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="process.html">Process</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Discoverability Audit</a></li>
+          <li><a href="services.html#book-clubs">Book Club Placement</a></li>
+          <li><a href="services.html#book-clubs">Goodreads &amp; Listopia</a></li>
+          <li><a href="services.html">Launch Strategy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="mailto:samuelposs672@gmail.com">samuelposs672@gmail.com</a></li>
+          <li>Working with authors and publishers worldwide</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Samuel Poss. All rights reserved.</span>
+      <span>Literary Reach Architect</span>
+    </div>
+    <p class="disclaimer">Results depend on the book, the genre and the market. No sales, rankings, list placements or book club selections are guaranteed.</p>
+  </div>
+</footer>
+
+<script src="js/script.js?v=2"></script>
+
+<script>
+  window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+  formspree('initForm', { formElement: '#my-form', formId: 'xbgyqekz' });
+</script>
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+</body>
+</html>
